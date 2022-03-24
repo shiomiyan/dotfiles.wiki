@@ -1,4 +1,9 @@
-## Consolas with nerdfonts
+
+
+- [M PLUS Rounded 1c (for font fallback)](https://fonts.google.com/specimen/M+PLUS+Rounded+1c?query=m+#standard-styles)
+- 
+
+**Consolas with nerdfonts**
 
 ```
 cd /path/to/workspace
