@@ -1,9 +1,16 @@
-## Monospace
+お気に入りの等幅フォント
 
+## 日本語対応フォント
+
+- [Sarasa Gothic](https://github.com/be5invis/Sarasa-Gothic)
 - [UDEV Gothic](https://github.com/yuru7/udev-gothic)
-- [Cica](https://github.com/miiton/Cica)
-- [M+ 1mn](https://mplus-fonts.osdn.jp/about2.html#download-2)
+- [PlemolJP](https://github.com/yuru7/PlemolJP)
+- [VL Gothic](http://vlgothic.dicey.org/)
 
-## Proportional
+## 日本語非対応だけど、お気に入りのフォント
 
-- [M PLUS Rounded 1c (for font fallback)](https://fonts.google.com/specimen/M+PLUS+Rounded+1c?query=m+#standard-styles)
+- [Cascadia Mono](https://github.com/microsoft/cascadia-code)
+- [Noto Sans Mono](https://fonts.google.com/noto/specimen/Noto+Sans+Mono)
+- Consolas (Windows only)
+- Osaka Mono (Mac only)
+- [SFMono Square (Mac only)](https://github.com/delphinus/homebrew-sfmono-square)
