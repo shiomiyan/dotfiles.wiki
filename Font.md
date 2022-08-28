@@ -11,6 +11,7 @@
 
 - [Cascadia Mono](https://github.com/microsoft/cascadia-code)
 - [Noto Sans Mono](https://fonts.google.com/noto/specimen/Noto+Sans+Mono)
+- [JetBrains Mono](https://www.jetbrains.com/ja-jp/lp/mono/) (UDEV Gothic 35でうまく表示できないとき)
 - Consolas (Windows only)
 - Osaka Mono (Mac only)
 - [SFMono Square (Mac only)](https://github.com/delphinus/homebrew-sfmono-square)
