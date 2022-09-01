@@ -5,8 +5,7 @@
 - [Sarasa Gothic](https://github.com/be5invis/Sarasa-Gothic)
 - [UDEV Gothic](https://github.com/yuru7/udev-gothic)
 - [PlemolJP](https://github.com/yuru7/PlemolJP)
-- [Cica](https://github.com/miiton/Cica)
-- [M+ 1mn](https://osdn.net/projects/mplus-fonts/)
+- [Cica](https://github.com/miiton/Cica
 - [VL Gothic](http://vlgothic.dicey.org/)
 
 ## 日本語非対応だけど、お気に入りのフォント
