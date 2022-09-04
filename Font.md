@@ -12,6 +12,9 @@
 
 - [Cascadia Mono](https://github.com/microsoft/cascadia-code)
 - [Noto Sans Mono](https://fonts.google.com/noto/specimen/Noto+Sans+Mono)
+- [IBM Plex](https://github.com/IBM/plex/)
+    - IBM Plex Sans JP (プロポーショナル)
+    - IBM Plex Mono
 - [JetBrains Mono](https://www.jetbrains.com/ja-jp/lp/mono/) (UDEV Gothic 35でうまく表示できないとき)
 - Consolas (Windows only)
 - Osaka Mono (Mac only)
