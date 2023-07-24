@@ -16,7 +16,7 @@
     - IBM Plex Mono
 - [JetBrains Mono](https://www.jetbrains.com/ja-jp/lp/mono/)
 - [Fira Code](https://github.com/tonsky/FiraCode)
-    - cv01, cv10
+    - `font-feature-settings: "cv01", "cv10", "ss08";`
 - Consolas (Windows only)
 - Osaka Mono (Mac only)
 - [SFMono Square (Mac only)](https://github.com/delphinus/homebrew-sfmono-square)
